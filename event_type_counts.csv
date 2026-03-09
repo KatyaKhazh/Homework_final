@@ -1,0 +1,4 @@
+event_type,count
+winevent_suspicious,4
+dns_frequent,5
+http_suspicious,3
