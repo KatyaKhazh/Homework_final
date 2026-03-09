@@ -385,7 +385,7 @@ def analyze_logs(filename):
 
     print("Файл event_type_counts.csv сохранён")
 
-    # Один график
+    # График
     labels = list(event_type_counts.keys())
     values = list(event_type_counts.values())
 
